@@ -163,6 +163,7 @@ The Student is not copying Gemini's words but the way it arranges them: two long
 
 - **A classifier can be right most of the time and still be wrong about where a particular text began.** Our held-out classifiers reach 85.9% accuracy on unchanged summaries, but ForgePrint achieves a **70.2% attack success rate** on CNN/DailyMail while preserving their meaning.
 - **Simply making a source label disappear is not the same as choosing a new one.** Looking only at evasion hides the gap: a 10.5-point difference in evasion becomes a **27.7-point difference** when the goal is to redirect attribution to a specific model.
+- **It is not a summarization quirk.** Run on long-form QA and open-domain dialogue, the same 4B rewriter reaches **82.6% on ASQA** and **90.1% on UltraChat**, against three held-out evaluators that are 82.1% and 90.3% accurate on unmodified responses. Summarization is the harder case, because a shared source document constrains what can be said.
 - **This exposes a real-world substitution threat:** a provider could serve a small open-source model while making its outputs look like they came from a commercial API. Using a 4B rewriter, we move open-model outputs toward a chosen commercial-model label with a **68.3% attack success rate**.
 
 ## Ethics and release
