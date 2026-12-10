@@ -38,9 +38,18 @@ queries. Fingerprint detectability is not source authenticity.
 - **This code** — inference only. Training code, optimizer state and attack logs
   are not released.
 
+- **roberta-3detector** — a later source detector trained across CNN/DailyMail,
+  ASQA and UltraChat at once, 87.4% accurate on the three held-out test sets
+  combined. It is not one of the four and no number in the paper depends on it;
+  it is there because it holds up across formats, which makes it the useful one
+  to put in front of people. In the same repository, under
+  `roberta-3detector/`.
+
 There is **no public rewriting demo**. The
-[detector demo](https://huggingface.co/spaces/HaohanYuan01/ForgePrint) runs the
-attribution classifier alone and produces no rewritten text.
+[detector demo](https://huggingface.co/spaces/HaohanYuan01/ForgePrint) runs
+`roberta-3detector` alone and produces no rewritten text. These detectors key on
+surface style, and the style a model falls into depends on the prompt it was
+given, so accuracy on text produced with your own prompts may fluctuate.
 
 ## Setup
 
