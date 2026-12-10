@@ -56,7 +56,9 @@ import tableQuality from "./assets/tables/table4.png";
   links={[
     { name: "arXiv", url: "https://arxiv.org/abs/2609.38831", icon: "academicons:arxiv" },
     { name: "Paper", url: "forgeprint-paper.pdf", icon: "ri:file-pdf-2-line" },
-    { name: "Code (coming soon)", url: "https://github.com/HaohanYuan01/ForgePrint", icon: "ri:github-line" },
+    { name: "Code", url: "https://github.com/HaohanYuan01/ForgePrint", icon: "ri:github-line" },
+    { name: "Detectors", url: "https://huggingface.co/HaohanYuan01/ForgePrint-detectors", icon: "ri:robot-2-line" },
+    { name: "Demo", url: "https://huggingface.co/spaces/HaohanYuan01/ForgePrint", icon: "ri:play-circle-line" },
   ]}
 >
   <Picture slot="background" src={cover} alt="" priority />
@@ -167,7 +169,9 @@ The Student is not copying Gemini's words but the way it arranges them: two long
 
 Targeted rewriting is dual-use &mdash; the capability that measures the weakness is the one that exploits it &mdash; so we keep the experiments contained: everything runs offline on generated summaries and offline classifiers, we query commercial APIs only to produce summaries, and we never test impersonation against a deployed service.
 
-Our code and evaluation suite will be released at [github.com/HaohanYuan01/ForgePrint](https://github.com/HaohanYuan01/ForgePrint). The trained rewriter is available on request under the terms of the Ethics Statement.
+The inference code is at [github.com/HaohanYuan01/ForgePrint](https://github.com/HaohanYuan01/ForgePrint) under the MIT license. The four held-out classifiers are public at [ForgePrint-detectors](https://huggingface.co/HaohanYuan01/ForgePrint-detectors), and you can try one of them in the [detector demo](https://huggingface.co/spaces/HaohanYuan01/ForgePrint).
+
+The trained rewriter, [ForgePrint-4B](https://huggingface.co/HaohanYuan01/ForgePrint-4B), is **available on request** under the terms of the Ethics Statement. It is a Model Derivative of `google/gemma-3-4b-it` and carries the Gemma Terms of Use, whose Prohibited Use Policy forbids misrepresenting the provenance of generated content; those terms bind every recipient. There is no public rewriting demo, and the demo above runs the detector alone.
 
 ## BibTeX
 
