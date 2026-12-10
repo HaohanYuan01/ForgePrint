@@ -1,0 +1,9 @@
+torch
+transformers==4.57.6
+peft
+accelerate
+safetensors
+sentencepiece
+scikit-learn==1.9.0
+joblib==1.6.0
+numpy
